@@ -79,13 +79,15 @@ My LeetCode problem-solving journey.
 | 71 | Minimum Cost To Make All Array Elements Equal | Medium | Array | [Solution](./Medium/min_cost_arr_elem_equal.py) | 2026-11-22 |
 | 72 | Isomorphic Strings | Easy | String | [Solution](./Easy2/isomorphic_strings.py) | 2026-11-22 |
 | 73 | Find All Numbers Disappeared In An Array | Easy | Array, Hash Table | [Solution](./Easy2/find_all_num_disappeared_in_array.py) | 2026-11-25 |
+| 74 | Pascal's Triangle | Easy | Array | [Solution](./Easy2/pascals_triangle.py) | 2026-12-15 |
+| 75 | Pascal's Triangle 2 | Easy | Array | [Solution](./Easy2/pascals_triangle_2.py) | 2026-12-15 |
 
 ## Stats
 
-- Easy: 60
+- Easy: 62
 - Medium: 11
 - Hard: 2
-- Total: 73
+- Total: 75
 
 ## Topics Covered
 
