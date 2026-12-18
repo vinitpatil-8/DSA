@@ -81,11 +81,13 @@ My LeetCode problem-solving journey.
 | 73 | Find All Numbers Disappeared In An Array | Easy | Array, Hash Table | [Solution](./Easy2/find_all_num_disappeared_in_array.py) | 2026-11-25 |
 | 74 | Pascal's Triangle | Easy | Array | [Solution](./Easy2/pascals_triangle.py) | 2026-12-15 |
 | 75 | Pascal's Triangle 2 | Easy | Array | [Solution](./Easy2/pascals_triangle_2.py) | 2026-12-15 |
+| 76 | Rotate Image | Medium | Array | [Solution](./Medium/rotate_image.py) | 2026-12-18 |
+| 77 | Set Matrix Zeroes | Medium | Array | [Solution](./Medium/set_matrix_zeroes.py) | 2026-12-18 |
 
 ## Stats
 
 - Easy: 62
-- Medium: 11
+- Medium: 13
 - Hard: 2
 - Total: 75
 
