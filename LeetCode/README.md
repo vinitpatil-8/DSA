@@ -83,13 +83,16 @@ My LeetCode problem-solving journey.
 | 75 | Pascal's Triangle 2 | Easy | Array | [Solution](./Easy2/pascals_triangle_2.py) | 2026-12-15 |
 | 76 | Rotate Image | Medium | Array | [Solution](./Medium/rotate_image.py) | 2026-12-18 |
 | 77 | Set Matrix Zeroes | Medium | Array | [Solution](./Medium/set_matrix_zeroes.py) | 2026-12-18 |
+| 78 | Count Subarrays With Exactly Two Equal Endpoints | Medium | Array | [Solution](./Medium/count_subarrays_with_exactly_2_equal_endpoints.py) | 2026-12-19 |
+| 79 | Sum Of Subarray Extremum Ratios 1 | Easy | Array | [Solution](./Easy2/sum_of_subarray_extremum_ratios_1.py) | 2026-12-19 |
+| 80 | Check If String Is a Prefix Of Array | Easy | Array, Two Pointer | [Solution](./Easy2/check_if_string_is_a_prefix_of_array.py) | 2026-12-19 |
 
 ## Stats
 
-- Easy: 62
-- Medium: 13
+- Easy: 64
+- Medium: 14
 - Hard: 2
-- Total: 75
+- Total: 80
 
 ## Topics Covered
 
