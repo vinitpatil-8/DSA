@@ -86,13 +86,15 @@ My LeetCode problem-solving journey.
 | 78 | Count Subarrays With Exactly Two Equal Endpoints | Medium | Array | [Solution](./Medium/count_subarrays_with_exactly_2_equal_endpoints.py) | 2026-12-19 |
 | 79 | Sum Of Subarray Extremum Ratios 1 | Easy | Array | [Solution](./Easy2/sum_of_subarray_extremum_ratios_1.py) | 2026-12-19 |
 | 80 | Check If String Is a Prefix Of Array | Easy | Array, Two Pointer | [Solution](./Easy2/check_if_string_is_a_prefix_of_array.py) | 2026-12-19 |
+| 81 | Sum of Subarray Ranges | Medium | Array | [Solution](./Medium/sum_of_subarray_ranges.py) | 2026-12-20 |
+| 82 | 3Sum | Medium | Array, Two Pointers | [Solution](./Medium/threesum.py) | 2026-12-20 |
 
 ## Stats
 
 - Easy: 64
-- Medium: 14
+- Medium: 16
 - Hard: 2
-- Total: 80
+- Total: 82
 
 ## Topics Covered
 
