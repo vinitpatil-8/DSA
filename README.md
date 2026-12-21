@@ -7,9 +7,9 @@ My daily journey of solving Data Structures & Algorithms problems.
 | Metric | Progress |
 |---|---:|
 | Days Completed | 18 |
-| Problems Solved | 71 |
-| Easy | 58 |
-| Medium | 11 |
+| Problems Solved | 82 |
+| Easy | 64 |
+| Medium | 16 |
 | Hard | 2 |
 
 ## 🧠 Topics
