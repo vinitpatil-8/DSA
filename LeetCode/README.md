@@ -88,13 +88,19 @@ My LeetCode problem-solving journey.
 | 80 | Check If String Is a Prefix Of Array | Easy | Array, Two Pointer | [Solution](./Easy2/check_if_string_is_a_prefix_of_array.py) | 2026-12-19 |
 | 81 | Sum of Subarray Ranges | Medium | Array | [Solution](./Medium/sum_of_subarray_ranges.py) | 2026-12-20 |
 | 82 | 3Sum | Medium | Array, Two Pointers | [Solution](./Medium/threesum.py) | 2026-12-20 |
+| 83 | Binary Search | Easy | Binary Search | [Solution](./Easy2/binary_search.py) | 2026-12-22 |
+| 84 | First Bad Version | Easy | Binary Search | [Solution](./Easy2/first_bad_version.py) | 2026-12-22 |
+| 85 | Valid Perfect Square | Easy | Binary Search | [Solution](./Easy2/valid_perfect_square.py) | 2026-12-22 |
+| 86 | Minimum Deletions For At Most K Distinct Elements | Easy | Hash table, Sorting, String, Greedy | [Solution](./Easy2/min_deletions_for_k_distinct_elems.py) | 2026-12-23 |
+| 87 | Guess Number Higher Or Lower | Easy | Binary Search | [Solution](./Easy2/guess_number_higher_or_lower.py) | 2026-12-23 |
+| 88 | Arrange Coins | Easy | Binary Search, Math | [Solution](./Easy2/arange_coins.py) | 2026-12-23 |
 
 ## Stats
 
-- Easy: 64
+- Easy: 70
 - Medium: 16
 - Hard: 2
-- Total: 82
+- Total: 88
 
 ## Topics Covered
 
@@ -107,3 +113,4 @@ My LeetCode problem-solving journey.
 - String
 - Sorting (Bubble sort, Binary sort, Merge sort)
 - Bit Manipulation
+- Binary Search
