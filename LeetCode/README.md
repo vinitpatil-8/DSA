@@ -94,13 +94,14 @@ My LeetCode problem-solving journey.
 | 86 | Minimum Deletions For At Most K Distinct Elements | Easy | Hash table, Sorting, String, Greedy | [Solution](./Easy2/min_deletions_for_k_distinct_elems.py) | 2026-12-23 |
 | 87 | Guess Number Higher Or Lower | Easy | Binary Search | [Solution](./Easy2/guess_number_higher_or_lower.py) | 2026-12-23 |
 | 88 | Arrange Coins | Easy | Binary Search, Math | [Solution](./Easy2/arange_coins.py) | 2026-12-23 |
+| 89 | Bulb Switcher | Medium | Math | [Solution](./Medium/bulb_switcher.py) | 2026-12-24 |
 
 ## Stats
 
 - Easy: 70
-- Medium: 16
+- Medium: 17
 - Hard: 2
-- Total: 88
+- Total: 89
 
 ## Topics Covered
 
