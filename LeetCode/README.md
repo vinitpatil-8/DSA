@@ -95,13 +95,14 @@ My LeetCode problem-solving journey.
 | 87 | Guess Number Higher Or Lower | Easy | Binary Search | [Solution](./Easy2/guess_number_higher_or_lower.py) | 2026-12-23 |
 | 88 | Arrange Coins | Easy | Binary Search, Math | [Solution](./Easy2/arange_coins.py) | 2026-12-23 |
 | 89 | Bulb Switcher | Medium | Math | [Solution](./Medium/bulb_switcher.py) | 2026-12-24 |
+| 90 | Toggle Light Bulbs | Easy | Sorting, Hash Map | [Solution](./Easy2/toggle_light_bulbs.py) | 2026-12-26 |
 
 ## Stats
 
-- Easy: 70
+- Easy: 71
 - Medium: 17
 - Hard: 2
-- Total: 89
+- Total: 90
 
 ## Topics Covered
 
