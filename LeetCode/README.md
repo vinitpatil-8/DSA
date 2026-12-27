@@ -96,13 +96,14 @@ My LeetCode problem-solving journey.
 | 88 | Arrange Coins | Easy | Binary Search, Math | [Solution](./Easy2/arange_coins.py) | 2026-12-23 |
 | 89 | Bulb Switcher | Medium | Math | [Solution](./Medium/bulb_switcher.py) | 2026-12-24 |
 | 90 | Toggle Light Bulbs | Easy | Sorting, Hash Map | [Solution](./Easy2/toggle_light_bulbs.py) | 2026-12-26 |
+| 91 | Traffic Signal Color | Easy | Simulation | [Solution](./Easy2/traffic_signal_color.py) | 2026-12-27 |
 
 ## Stats
 
-- Easy: 71
+- Easy: 72
 - Medium: 17
 - Hard: 2
-- Total: 90
+- Total: 91
 
 ## Topics Covered
 
