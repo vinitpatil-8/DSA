@@ -97,13 +97,20 @@ My LeetCode problem-solving journey.
 | 89 | Bulb Switcher | Medium | Math | [Solution](./Medium/bulb_switcher.py) | 2026-12-24 |
 | 90 | Toggle Light Bulbs | Easy | Sorting, Hash Map | [Solution](./Easy2/toggle_light_bulbs.py) | 2026-12-26 |
 | 91 | Traffic Signal Color | Easy | Simulation | [Solution](./Easy2/traffic_signal_color.py) | 2026-12-27 |
+| 92 | Snake In Matrix | Easy | Simulation | [Solution](./Easy2/snake_in_matrix.py) | 2026-12-29 |
+| 93 | Minimum Operations To Make Array Sum Divisible By K | Easy | Array, Math | [Solution](./Easy2/min_operations_to_make_sum_divisible_by_k.py) | 2026-12-29 |
+| 94 | Reverse Degree Of A String | Easy | String | [Solution](./Easy2/reverse_degree_of_a_string.py) | 2026-12-29 |
+| 95 | Build Array From Permutation | Easy | Array | [Solution](./Easy2/build_array_from_permutation.py) | 2026-12-29 |
+| 96 | Find The Maximum Number Achievable | Easy | Math | [Solution](./Easy2/max_num_achievable.py) | 2026-12-29 |
+| 97 | Mirror Distance Of An Integer | Easy | Math | [Solution](./Easy2/mirror_distance_of_an_integer.py) | 2026-12-29 |
+| 98 | Divisible And Non-Divisible Sums Difference | Easy | Math | [Solution](./Easy2/divisible_and_non_divisible_sums_difference.py) | 2026-12-29 |
 
 ## Stats
 
-- Easy: 72
+- Easy: 79
 - Medium: 17
 - Hard: 2
-- Total: 91
+- Total: 98
 
 ## Topics Covered
 
