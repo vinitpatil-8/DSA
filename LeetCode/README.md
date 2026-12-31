@@ -104,13 +104,17 @@ My LeetCode problem-solving journey.
 | 96 | Find The Maximum Number Achievable | Easy | Math | [Solution](./Easy2/max_num_achievable.py) | 2026-12-29 |
 | 97 | Mirror Distance Of An Integer | Easy | Math | [Solution](./Easy2/mirror_distance_of_an_integer.py) | 2026-12-29 |
 | 98 | Divisible And Non-Divisible Sums Difference | Easy | Math | [Solution](./Easy2/divisible_and_non_divisible_sums_difference.py) | 2026-12-29 |
+| 99 | Kth Distinct String In An Array | Easy | Hash Table, Array | [Solution](./Easy2/kth_distinct_string_in_an_array.py) | 2026-12-30 |
+| 100 | Find Center Of Star Graph | Easy | Graph | [Solution](./Easy2/find_center_of_star_graph.py) | 2026-12-31 |
+| 101 | Restore Finishing Order | Easy | Array | [Solution](./Easy2/restore_finishing_order.py) | 2026-12-31 |
+| 102 | Concatenate Array With Reverse | Easy | Array | [Solution](./Easy2/concatenate_array_with_reverse.py) | 2026-12-31 |
 
 ## Stats
 
-- Easy: 79
+- Easy: 83
 - Medium: 17
 - Hard: 2
-- Total: 98
+- Total: 102
 
 ## Topics Covered
 
