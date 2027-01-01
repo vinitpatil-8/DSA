@@ -108,13 +108,14 @@ My LeetCode problem-solving journey.
 | 100 | Find Center Of Star Graph | Easy | Graph | [Solution](./Easy2/find_center_of_star_graph.py) | 2026-12-31 |
 | 101 | Restore Finishing Order | Easy | Array | [Solution](./Easy2/restore_finishing_order.py) | 2026-12-31 |
 | 102 | Concatenate Array With Reverse | Easy | Array | [Solution](./Easy2/concatenate_array_with_reverse.py) | 2026-12-31 |
+| 103 | Relative Ranks | Easy | Array, Hash Table | [Solution](./Easy2/relative_ranks.py) | 2027-01-01 |
 
 ## Stats
 
-- Easy: 83
+- Easy: 84
 - Medium: 17
 - Hard: 2
-- Total: 102
+- Total: 103
 
 ## Topics Covered
 
